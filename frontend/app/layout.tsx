@@ -22,10 +22,27 @@ const mono = JetBrains_Mono({
   display: "swap",
 });
 
+const siteDescription =
+  "Manan Ashraf, a full-stack web developer specializing in management systems and web automation. Turning ideas into reliable, well-built products.";
+
 export const metadata: Metadata = {
+  // Lets Next.js turn relative URLs (like the generated /opengraph-image)
+  // into the absolute URLs that LinkedIn and other link previews require.
+  metadataBase: new URL("https://dev-by-manan.netlify.app"),
   title: "Dev by Manan — Full-Stack Web Developer",
-  description:
-    "Manan Ashraf, a full-stack web developer specializing in management systems and web automation. Turning ideas into reliable, well-built products.",
+  description: siteDescription,
+  openGraph: {
+    type: "website",
+    url: "/",
+    siteName: "Dev by Manan",
+    title: "Manan Ashraf: Full-Stack Developer",
+    description: siteDescription,
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Manan Ashraf: Full-Stack Developer",
+    description: siteDescription,
+  },
 };
 
 // Matches the mobile browser chrome (address bar) to whichever theme is
