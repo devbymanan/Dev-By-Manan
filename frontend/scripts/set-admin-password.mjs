@@ -27,9 +27,11 @@ const rl = createInterface({ input: process.stdin, output, terminal: true });
 
 function ask(question, { hidden = false } = {}) {
   return new Promise((resolve) => {
-    process.stdout.write(question);
+    // readline redraws the line, so it must know the prompt or it erases it.
+    // While muted it can't draw anything, so print hidden prompts directly.
+    if (hidden) process.stdout.write(question);
     muted = hidden;
-    rl.question("", (answer) => {
+    rl.question(hidden ? "" : question, (answer) => {
       muted = false;
       if (hidden) process.stdout.write("\n");
       resolve(answer);
