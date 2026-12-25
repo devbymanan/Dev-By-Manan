@@ -29,3 +29,4 @@ export async function DELETE(
     return NextResponse.json({ error: "Failed to delete image" }, { status: 500 });
   }
 }
+
