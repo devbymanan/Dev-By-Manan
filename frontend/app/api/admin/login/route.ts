@@ -51,7 +51,7 @@ export async function POST(request: Request) {
     const message = error instanceof Error ? error.message : "Internal server error";
     console.error("Admin login error:", message);
     return NextResponse.json(
-      { error: message },
+      { error: "Internal server error" },
       { status: 500 }
     );
   }
