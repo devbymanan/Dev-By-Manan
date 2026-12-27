@@ -29,7 +29,7 @@ export default function ResumeDownloadButton() {
         disabled={loading}
         className="inline-flex items-center gap-2 rounded-full border border-line px-5 py-2.5 text-sm font-medium text-ink transition-colors duration-200 hover:border-signal hover:text-signal disabled:opacity-50"
       >
-        <Download size={15} /> {loading ? "Preparing…" : "Download résumé"}
+        <Download size={15} /> {loading ? "Preparing…" : "Download resume"}
       </button>
       {error && (
         <p className="mt-2 text-xs text-ink-muted" role="alert">
