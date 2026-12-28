@@ -26,3 +26,4 @@ frontend/out/
 .neon
 node_modules/
 .env.local
+*.tsbuildinfo

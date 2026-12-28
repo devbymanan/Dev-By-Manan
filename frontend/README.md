@@ -12,9 +12,7 @@ cp .env.example .env.local
 npm run dev          # http://localhost:3000
 ```
 
-Requires the backend running (see `../backend/README.md`) — sections fetch
-live data from the Flask API and degrade gracefully (empty states, not
-crashes) if it's unreachable.
+The API routes are part of this app (`app/api`), so no separate backend is needed. See the root `README.md`.
 
 ## What's built (Phase 2)
 
